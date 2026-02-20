@@ -31,14 +31,7 @@ Me apasiona construir software bien estructurado, desde aplicaciones de escritor
 
 ---
 
-## 📊 Estadísticas
-
-![LeoNarvaez2004's GitHub stats](https://github-readme-stats.vercel.app/api?username=LeoNarvaez2004&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LeoNarvaez2004&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/leonardo-narvaez)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tu-correo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-vinicio-narv%C3%A1ez-criollo-714a851a9/)
+[![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:leonardo_8.8@live.com)
